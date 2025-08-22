@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #150f76;
+}
+.nome{
+    color:#0b00a0;
+    background-color: #7670dd;
+    padding: 10px;
+    font-size: 30px;
+    margin-block: 20px;
+    text-align: center;
+    
+}
+.apelido{
+    color:#0b00a0;
+    background-color: #aaa5ff;
+    padding: 10px;
+    font-size: 50px;
+    text-align: center;
+}
